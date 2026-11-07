@@ -11,7 +11,7 @@ asciinema rec --overwrite -q -i 1.0 -t "Better Every Run v0.5.5" \
 Render the inline README artifact:
 
 ```bash
-npx --yes svg-term-cli --in assets/better-every-run-terminal-demo.cast \
+npx --yes svg-term-cli@2.1.1 --in assets/better-every-run-terminal-demo.cast \
   --out assets/better-every-run-terminal-demo.svg --window --width 100 --height 32
 ```
 

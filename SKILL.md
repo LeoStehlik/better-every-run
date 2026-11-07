@@ -3,7 +3,7 @@ name: ber
 description: "Better Every Run: capture explicit /ber corrections, review them, and promote only the lessons that deserve durable memory, skill rules, or evals."
 user-invocable: true
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 # Better Every Run
 
@@ -81,3 +81,5 @@ Before publishing or packaging, verify:
 - lesson-card, lifecycle, and eval-fixture demos are generic and contain no private workspace paths, chat IDs, tokens, or hostnames
 - examples contain no private workspace paths, chat IDs, tokens, or hostnames
 - docs say activation is explicit-only and persistence is disclosed
+
+Promotion and eval helpers reject non-accepted or expired lessons and symlinked target paths. Cards bind the lesson content as well as the target hash; edit either and generate a fresh card. `/ber report` reports only the current project’s local store.

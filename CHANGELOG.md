@@ -1,3 +1,8 @@
+# 0.6.1
+
+- Enforce accepted, unexpired lifecycle on cards, promotion and eval export.
+- Reject symlinked targets/parents and bind cards to lesson content.
+
 # Changelog
 
 ## v0.6.0
