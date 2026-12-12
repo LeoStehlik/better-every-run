@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.7.1
+
+- Open the correction walkthrough in a browser with direct links for all three examples.
+
 ## v0.7.0
 
 - Show how to review a correction with three interactive examples.

@@ -2,7 +2,7 @@
 name: ber
 description: "Help your AI agent learn from mistakes you point out. Use Better Every Run (/ber) for explicit agent corrections. Review a local lesson before saving it as a memory, skill rule or regression test case. Never capture ordinary chat."
 metadata:
-  version: "0.7.0"
+  version: "0.7.1"
 ---
 # Better Every Run
 
@@ -91,4 +91,4 @@ Promotion and eval helpers reject non-accepted or expired lessons and symlinked 
 
 ## Examples and source
 
-[Try the correction walkthrough on GitHub](https://github.com/LeoStehlik/better-every-run#try-a-correction) or [inspect the local helper](https://github.com/LeoStehlik/better-every-run/blob/main/scripts/ber.js). The examples are optional. No network request is needed to record or review corrections.
+[Try the interactive walkthrough](https://leostehlik.com/better-every-run/) or [inspect the local helper](https://github.com/LeoStehlik/better-every-run/blob/main/scripts/ber.js). The examples are optional. No network request is needed to record or review corrections.
