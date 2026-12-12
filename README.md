@@ -6,7 +6,7 @@ Yesterday you asked it to run the tests before saying “done”. Today you open
 
 Better Every Run lets you turn a correction into a rule the next agent can read. You choose which corrections to record and which ones belong in the project.
 
-[Try a correction](#try-a-correction) · [Install](#install) · [Open on ClawHub](https://clawhub.ai/leostehlik/skills/better-every-run)
+**[Try the interactive walkthrough](https://leostehlik.com/better-every-run/)** · [Install](#install) · [Open on ClawHub](https://clawhub.ai/leostehlik/skills/better-every-run)
 
 ## Try a correction
 
@@ -38,7 +38,7 @@ That reply is illustrative. Better Every Run records the rule. The agent still h
 
 </details>
 
-**[Download the interactive walkthrough](https://github.com/LeoStehlik/better-every-run/raw/refs/heads/main/examples/walkthrough.html)** and open it in a browser. Try a coding mistake, a newsletter that keeps switching to US spelling or a release that passed its build but never went live. Compare both decisions in each example. It runs offline with simulated files and replies.
+Try a different mistake in your browser. [Fix a newsletter that keeps using US spelling](https://leostehlik.com/better-every-run/#writing) or [question a deployment that passed the build](https://leostehlik.com/better-every-run/#deployment). The walkthrough simulates the files and replies. No installation required.
 
 ## Install
 
